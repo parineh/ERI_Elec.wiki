@@ -8,6 +8,8 @@ This page presents some design sheets and brief explanations of these industrial
 
 # Project
 
+This project consists of five panels each including multiple sub-systems, such as electrical boards, that must operate together. Here, only some mechanical diagrams, block diagrams, schematics, and PCB drawings of them is provided.
+
 ## Project Steps
 
 Here are the main steps undertaken for the projects detailed in this section:
