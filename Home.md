@@ -30,8 +30,6 @@ Here are the main steps undertaken for the projects detailed in this section:
 
 ![image](https://github.com/parineh/ERI_Elec/assets/88362316/27c89c46-3c70-46d3-9f89-20a3d336bb3f)
 
-![image](https://github.com/parineh/ERI_Elec/assets/88362316/0ac2677c-5483-4784-b12c-ac3a99c53cdc)
-
 ![image](https://github.com/parineh/ERI_Elec/assets/88362316/7396cd53-5636-4808-8886-43e7e78279b9)
 
 ![sodapdf-converted](https://github.com/parineh/ERI_Elec/assets/88362316/68aec5a2-3c52-4277-98b6-28b30167ee7b)
