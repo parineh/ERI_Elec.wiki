@@ -4,9 +4,9 @@ Due to the confidentiality of the project data as mentioned in the contracts, th
 
 This page presents some design sheets and brief explanations of these industrial projects. 
 
-![20170925_124504](https://github.com/parineh/ERI_Elec/assets/88362316/01a365c8-54e6-4f25-b8b2-9890d3c4a385)
 
-# Project 1
+
+# Project
 
 ## Project Steps
 
@@ -34,4 +34,12 @@ Here are the main steps undertaken for the projects detailed in this section:
 
 ![sodapdf-converted](https://github.com/parineh/ERI_Elec/assets/88362316/68aec5a2-3c52-4277-98b6-28b30167ee7b)
 
+![image](https://github.com/parineh/ERI_Elec/assets/88362316/ab56643a-f2a3-4ad1-9cce-87e42cc1eb38)
 
+![image](https://github.com/parineh/ERI_Elec/assets/88362316/887473de-2ce9-4671-b149-762dbd4d6c7c)
+
+![image](https://github.com/parineh/ERI_Elec/assets/88362316/b12079bd-903f-4e68-bf08-a2313e4549d9)
+
+![image](https://github.com/parineh/ERI_Elec/assets/88362316/9f1e359c-aef6-45b1-8352-780fe4a8ef66)
+
+![image](https://github.com/parineh/ERI_Elec/assets/88362316/8f917ad0-98c0-4a84-bd0d-d619cfc8a205)
